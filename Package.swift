@@ -18,7 +18,7 @@ let package = Package(
         // Dependencies declare other packages that this package depends on.
         .package(url: "https://github.com/apple/swift-argument-parser.git", from: "1.8.2"),
         .package(url: "https://github.com/apple/swift-log.git", from: "1.18.0"),
-        .package(url: "https://github.com/apple/swift-nio.git", from: "2.106.0"),
+        .package(url: "https://github.com/apple/swift-nio.git", from: "2.106.1"),
         .package(url: "https://github.com/apple/swift-nio-ssh.git", from: "0.15.1"),
         .package(url: "https://github.com/hummingbird-project/hummingbird.git", from: "2.29.0"),
         .package(url: "https://github.com/jpsim/Yams.git", from: "6.3.0"),
